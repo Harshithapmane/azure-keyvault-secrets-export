@@ -18,4 +18,4 @@ Install-Module Az, ImportExcel -Scope CurrentUser
 ```
 
 ## Security warning
-With values included, the Excel file contains **plaintext secrets**. Keep the container private, restrict access with RBAC, and delete the file when done. For real backups prefer Key Vault's built-in backup. **Never commit exported files to this repo.**
+With values included, the Excel file contains **plaintext secrets**. Keep the container private, restrict access with RBAC, and delete the file when done.
